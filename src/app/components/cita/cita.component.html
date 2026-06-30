@@ -1,0 +1,14 @@
+<ion-item>
+  <ion-label>
+    <h2>{{ cita.frase }}</h2>
+    <p>{{ cita.autor }}</p>
+  </ion-label>
+
+  <ion-button
+    color="danger"
+    fill="clear"
+    *ngIf="mostrarBotonEliminar"
+    (click)="eliminarCita()">
+    Eliminar
+  </ion-button>
+</ion-item>

@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Citas</ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button routerLink="/citas">
+        Gestionar
+      </ion-button>
+
+      <ion-button routerLink="/configuracion">
+        Configuración
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card *ngIf="citaAleatoria">
+    <ion-card-header>
+      <ion-card-title>Cita aleatoria</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <app-cita
+        [cita]="citaAleatoria"
+        [mostrarBotonEliminar]="mostrarBotonEliminar">
+      </app-cita>
+
+      <ion-button expand="block" (click)="cargarCitaAleatoria()">
+        Nueva cita aleatoria
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>
